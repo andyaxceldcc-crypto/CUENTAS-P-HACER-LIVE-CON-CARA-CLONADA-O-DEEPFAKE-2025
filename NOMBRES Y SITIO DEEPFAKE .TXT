@@ -1,0 +1,50 @@
+1. DeepFaceLive – https://github.com/iperov/DeepFaceLive :contentReference[oaicite:0]{index=0}
+2. DeepFaceLab – https://github.com/iperov/DeepFaceLab :contentReference[oaicite:1]{index=1}
+3. Deep‑Live‑Cam – https://github.com/hacksider/Deep‑Live‑Cam :contentReference[oaicite:2]{index=2}
+4. Faceswap (open‑source) – https://www.aitoolnet.com/faceswap :contentReference[oaicite:3]{index=3}
+5. LiveSync – https://livesync.io (servicio cloud) :contentReference[oaicite:4]{index=4}
+6. Magicam – https://magicam.live (real‑time face + voice) :contentReference[oaicite:5]{index=5}
+7. Swapface – https://swapface.ai (real‑time) :contentReference[oaicite:6]{index=6}
+8. Deepswap.ai – https://deepswap.ai
+9. VidMage AI – https://vidmage.ai
+10. FaceSwapper (online) – https://faceswap.online
+11. Unboring.ai – https://unboring.ai
+12. FacePlay – https://faceplay.ai
+13. Reface App – https://reface.app
+14. Jiggy – https://jiggy.ai
+15. Zao – https://zaoapp.com
+16. DeepSwap Pro – https://deepswap.pro
+17. FakeApp – https://fakeapp.org (legacy tool)
+18. Faceswap‑Online – https://faceswaponline.com
+19. Morphin – https://morphin.ai
+20. Wombo AI – https://wombo.art
+21. Reflect.tech – https://reflect.tech
+22. FaceFusion – https://facefusion.ai
+23. Pykaso Face Swap – https://pykaso.com
+24. Deepfake Maker – https://deepfakemaker.com :contentReference[oaicite:7]{index=7}
+25. Nano Banana AI – https://nanobanana.ai :contentReference[oaicite:8]{index=8}
+26. DeepArtFace – https://deepartface.com
+27. DeepBrain AI – https://deepbrainai.io
+28. Synthesia (AI avatars) – https://synthesia.io
+29. Lensa AI (Face Swap) – https://lensa.com
+30. Facehub AI – https://facehub.live
+31. TokkingHeads – https://tokkingheads.com
+32. MotionPortrait – https://motionportrait.com
+33. MobileFaceSwap – https://github.com/your‑mobilefaceswap (buscar mirror en GitHub)
+34. sd‑webui‑roop‑uncensored (AUTOMATIC1111 plugin) – https://github.com/search?q=sd‑webui‑roop‑uncensored
+35. Rope / Rope‑Opal fork – https://github.com/search?q=rope+deepfake :contentReference[oaicite:9]{index=9}
+36. FaceAnimator modules – https://github.com/search?q=FaceAnimator
+37. Akool Face Swap – https://akool.ai
+38. Duoface – https://duoface.ai
+39. DeepFusion (community) – https://deepfusion.dev
+40. DeepFaceKit – https://github.com/search?q=deepfacekit
+41. Magic Hour – https://magichour.ai
+42. Deepseek (face swap tech) – https://deepseek.ai
+43. DeepAny (credits based) – https://deepany.com
+44. Face2Face (academic demo) – https://github.com/search?q=face2face+deepfake
+45. SimSwap – https://github.com/neuralchen/SimSwap :contentReference[oaicite:10]{index=10}
+46. FOMM (First Order Motion Model) – https://github.com/AliaksandrSiarohin/first‑order‑motion‑model
+47. HeadSwap tools – https://github.com/search?q=headswap
+48. DeepFaceGen – https://deepfacegen.com
+49. DeepFakeMakerTool (general) – https://deepfaketool.com
+50. AI Face Morpher tools – https://aifacemorpher.com
